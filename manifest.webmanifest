@@ -1,0 +1,17 @@
+{
+  "name": "Instrument Index · Unidades 044, 111 y 113",
+  "short_name": "Instrument Index",
+  "description": "Buscador de instrumentos de las unidades 044, 111 y 113. Funciona sin conexión.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#16161c",
+  "theme_color": "#1e1e24",
+  "icons": [
+    {"src": "img/icono-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "img/icono-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "img/icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"},
+    {"src": "img/icono.svg", "sizes": "any", "type": "image/svg+xml"}
+  ]
+}
